@@ -3,6 +3,8 @@
 An MCP server for [hr.harnsy.dev](https://hr.harnsy.dev), the catalog of AI employees. Add it to an agent client and
 ask in plain words: «Find an accountant on hr and install it in this project».
 
+Which way fits you (OpenClaw, Hermes Agent or any MCP client): [Hire an AI employee in OpenClaw, Hermes Agent or an MCP client](https://harnsy.dev/hire-ai-employees-openclaw-hermes-mcp).
+
 An employee is a role with a character: who it is, how it decides and speaks, its job, and the skills it works with.
 The server is read-only and keeps no state. It cannot write to your disk, so it returns the employee as a list of files
 and your own agent writes them, after asking you.
