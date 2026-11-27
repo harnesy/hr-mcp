@@ -1,8 +1,18 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "dev.harnsy/hr",
-  "title": "hr.harnsy.dev catalog",
-  "description": "Search the hr.harnsy.dev catalog of AI agent employees and read one as files to install.",
+  "title": "hr.harnsy.dev: AI employees catalog",
+  "description": "Find AI employees on hr.harnsy.dev and install one in Claude Code, Codex, OpenClaw or Hermes Agent.",
+  "websiteUrl": "https://harnsy.dev/hire-ai-employees-openclaw-hermes-mcp?utm_source=directory&utm_medium=listing&utm_campaign=2026-11-30-directory-1&utm_content=mcp-registry",
+  "icons": [
+    {
+      "src": "https://harnsy.dev/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
   "version": "0.1.0",
   "repository": {
     "url": "https://github.com/harnesy/hr-mcp",
